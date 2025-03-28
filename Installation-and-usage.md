@@ -20,3 +20,10 @@ Make sure you have an internet connexion, so it can downloads all the packages r
 You can now download our the latest version of our program from Github in the Release section. 
 If you did everything before carrefuly, you will now be able to run our program by double clicking on main.py.
 Enjoy!
+
+# Usage
+
+In this second part, you will learn how to use correctly our program.
+
+## Main Menu
+
