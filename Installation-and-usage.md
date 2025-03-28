@@ -13,7 +13,7 @@ You can now click the Install Now! button.
 ## Pygame
 
 To install pygame, you must open a cmd and run the following command : `pip install pygame`. 
-Make sure you have a internet connexion, so it can download all the packages required.
+Make sure you have an internet connexion, so it can downloads all the packages required.
 
 ## Download our program and run it
 
